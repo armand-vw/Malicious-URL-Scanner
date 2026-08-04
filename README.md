@@ -1,4 +1,4 @@
-<h1 align="center">🔍 Malicious URL Scanner</h1>
+<h1 align="center"> Malicious URL Scanner</h1>
 <p align="center">
   <strong>Lightweight async web application for detecting phishing, malware, and suspicious URLs</strong>
 </p>
