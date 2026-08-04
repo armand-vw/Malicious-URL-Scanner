@@ -91,7 +91,8 @@ Built for security researchers, SOC analysts, and anyone who wants to know if a 
 
 ##  Screenshots
 
-<!-- TODO: Add screenshots after deploying -->
+<img width="1917" height="873" alt="image" src="https://github.com/user-attachments/assets/129f9f64-e8e8-4437-9eea-ad08d7d3a6f7" />
+
 <p align="center">
   <i>Screenshots coming soon — single URL scan, batch mode, and High-risk detection</i>
 </p>
