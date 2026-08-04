@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malicious URL Scanner</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Malicious URL Scanner</h1>
+            <p class="subtitle">Inspect URLs for phishing, malware, and suspicious patterns</p>
+        </header>
+
+        <main>
+            <!-- Scan Mode Tabs -->
+            <div class="tabs">
+                <button class="tab active" data-tab="single">Single URL</button>
+                <button class="tab" data-tab="batch">Batch Scan</button>
+            </div>
+
+            <!-- Single URL Form -->
+            <div class="tab-content active" id="tab-single">
+                <form id="scan-form" class="scan-form" autocomplete="off">
+                    <div class="input-group">
+                        <input
+                            type="text"
+                            id="url-input"
+                            placeholder="Enter a URL to scan (e.g. https://example.com)"
+                            autocomplete="off"
+                            spellcheck="false"
+                        >
+                        <button type="submit" id="scan-btn">Scan</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Batch URL Form -->
+            <div class="tab-content" id="tab-batch">
+                <form id="batch-form" class="scan-form" autocomplete="off">
+                    <textarea
+                        id="batch-input"
+                        placeholder="Paste URLs here, one per line (max 100)..."
+                        rows="8"
+                        spellcheck="false"
+                    ></textarea>
+                    <div class="batch-actions">
+                        <span id="url-count">0 URLs</span>
+                        <button type="submit" id="batch-scan-btn">Scan All</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Scanning<span class="dots"></span></p>
+            </div>
+
+            <!-- Batch Progress Bar -->
+            <div id="batch-progress" class="batch-progress hidden">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <span id="progress-text">0 / 0</span>
+            </div>
+
+            <!-- Results Container -->
+            <div id="results" class="results"></div>
+
+            <!-- Error Banner -->
+            <div id="error" class="error hidden"></div>
+        </main>
+
+        <footer>
+            <p>No URLs are stored on this server. If API keys are configured, URLs are submitted to third-party services (VirusTotal, URLScan.io) for threat intelligence.</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/scanner.js"></script>
+</body>
+</html>
