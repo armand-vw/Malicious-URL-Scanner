@@ -16,7 +16,7 @@
 
 ---
 
-## 📖 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Architecture](#-architecture)
@@ -34,7 +34,7 @@
 
 ---
 
-## 🔬 Overview
+##  Overview
 
 Malicious URL Scanner inspects URLs for phishing indicators, malicious structural patterns, domain anomalies, and network redirects. It combines **static heuristics**, **async network reconnaissance**, and **optional threat intelligence APIs** into a single unified risk score (0–100).
 
@@ -42,7 +42,7 @@ Built for security researchers, SOC analysts, and anyone who wants to know if a 
 
 ---
 
-## 🏗 Architecture
+##  Architecture
 
 ```
                     ┌─────────────────┐
@@ -89,7 +89,7 @@ Built for security researchers, SOC analysts, and anyone who wants to know if a 
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 <!-- TODO: Add screenshots after deploying -->
 <p align="center">
@@ -98,7 +98,7 @@ Built for security researchers, SOC analysts, and anyone who wants to know if a 
 
 ---
 
-## ✨ Features
+##  Features
 
 ### Static Analysis (zero network calls)
 - Raw IP address detection in host position
@@ -134,7 +134,7 @@ Built for security researchers, SOC analysts, and anyone who wants to know if a 
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - **Python 3.11+**
@@ -169,7 +169,7 @@ The server auto-detects a free port and opens your browser automatically.
 
 ---
 
-## 📡 API Reference
+##  API Reference
 
 ### Health Check
 
@@ -254,7 +254,7 @@ Content-Type: application/json
 
 ---
 
-## ⚖️ Scoring Engine
+##  Scoring Engine
 
 | Component | Weight (with APIs) | Weight (no APIs) |
 |---|---|---|
@@ -275,7 +275,7 @@ When 3+ heuristic flags fire simultaneously on the same URL, a confidence multip
 
 ---
 
-## 🛡️ Detection Capabilities
+##  Detection Capabilities
 
 | Attack Type | Detected By | Example |
 |---|---|---|
@@ -292,18 +292,18 @@ When 3+ heuristic flags fire simultaneously on the same URL, a confidence multip
 
 ---
 
-## 🔒 Security
+##  Security
 
 - **No JS execution** — The scanner performs HTTP HEAD/GET only. No browser, no rendering engine, no script evaluation
 - **SSRF protection** — All connections to private, loopback, link-local, and reserved IP ranges are blocked before any outbound request
 - **3-second timeout** — Every network call has a strict deadline to prevent hanging
 - **API key isolation** — Keys are read from environment variables at call time, never stored in code or logs
 - **Graceful degradation** — All third-party API integrations fail silently when keys are missing; scoring weights redistribute automatically
-- **⚠️ Privacy note** — When VT_API_KEY or URLSCAN_API_KEY are configured, scanned URLs are submitted to VirusTotal and/or URLScan.io for threat intelligence lookups
+- ** Privacy note** — When VT_API_KEY or URLSCAN_API_KEY are configured, scanned URLs are submitted to VirusTotal and/or URLScan.io for threat intelligence lookups
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 .
@@ -335,7 +335,7 @@ When 3+ heuristic flags fire simultaneously on the same URL, a confidence multip
 
 ---
 
-## 🔧 Configuration
+##  Configuration
 
 | Environment Variable | Required | Description |
 |---|---|---|
@@ -346,7 +346,7 @@ Copy `.env.example` to `.env` and fill in your keys. The application functions f
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, coding standards, and pull request guidelines.
 
@@ -354,7 +354,7 @@ Bug reports and feature requests are welcome via [GitHub Issues](https://github.
 
 ---
 
-## 📄 License
+##  License
 
 MIT © [Armand van Wyk](https://github.com/armand-vw)
 
