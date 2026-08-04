@@ -92,10 +92,10 @@ Built for security researchers, SOC analysts, and anyone who wants to know if a 
 ##  Screenshots
 
 <img width="1917" height="873" alt="image" src="https://github.com/user-attachments/assets/129f9f64-e8e8-4437-9eea-ad08d7d3a6f7" />
+<img width="1915" height="872" alt="image" src="https://github.com/user-attachments/assets/44235709-97d3-4222-9626-c19e19e238d1" />
 
-<p align="center">
-  <i>Screenshots coming soon — single URL scan, batch mode, and High-risk detection</i>
-</p>
+
+
 
 ---
 
